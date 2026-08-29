@@ -1,0 +1,65 @@
+Sofía Ramírez es AI Engineer Senior, con 8 años de experiencia en desarrollo
+de software y los últimos 4 enfocados en sistemas de inteligencia artificial
+aplicada. Trabaja actualmente en Nimbus Data Labs. En los últimos años se
+especializó en arquitecturas de agentes, RAG en producción y fine-tuning de
+modelos de lenguaje, y hoy lidera el equipo de IA aplicada de su empresa.
+Cuenta con una Maestría en Ciencias de la Computación.
+
+Sofía trabaja como AI Engineer Senior en Nimbus Data Labs desde marzo de
+2021 hasta la actualidad. Sus responsabilidades incluyen: diseño y
+mantenimiento de pipelines de RAG en producción con más de 2 millones de
+consultas mensuales, fine-tuning de modelos open source (Llama, Mistral)
+para casos de uso específicos de clientes, liderazgo técnico de un equipo
+de 4 ingenieros, definición de arquitectura de agentes con tool use y
+function calling, y evaluación sistemática de calidad de modelos mediante
+frameworks de eval propios. Usa herramientas como LangChain, LlamaIndex,
+Pinecone, Docker, Kubernetes y AWS (Bedrock, SageMaker, Lambda) en su
+trabajo diario.
+
+Antes de Nimbus Data Labs, Sofía trabajó en Cronos Software como Backend
+Developer Semi-Senior, desde julio de 2018 hasta febrero de 2021.
+Desarrolló APIs REST y GraphQL en Python (Django, FastAPI) para productos
+fintech, participó en la migración de una arquitectura monolítica a
+microservicios, y trabajó con bases de datos relacionales (PostgreSQL) y
+no relacionales (MongoDB) en entornos de alta concurrencia.
+
+Antes de eso, Sofía trabajó como Desarrolladora Junior en Bitforge, desde
+enero de 2016 hasta junio de 2018. Sus tareas incluían desarrollo de
+features en aplicaciones web con Python y JavaScript, corrección de bugs,
+y participación en ceremonias ágiles bajo metodología Scrum.
+
+Sofía tiene una Maestría en Ciencias de la Computación, orientación
+Inteligencia Artificial, de la Universidad de Buenos Aires (2018-2020). Su
+tesis abordó técnicas de retrieval semántico aplicadas a bases de
+conocimiento corporativas.
+
+Sofía completó además varios cursos de especialización: Deep Learning
+Specialization en DeepLearning.AI (2021), cubriendo redes neuronales,
+CNNs, RNNs y arquitecturas transformer; y AWS Certified Machine Learning -
+Specialty (obtenida en 2022), sobre diseño e implementación de soluciones
+de ML en AWS.
+
+RAG-Bench es un proyecto personal de Sofía: un framework open source para
+evaluar sistemas de RAG de forma automatizada, comparando distintas
+estrategias de chunking, embeddings y reranking sobre datasets públicos.
+El proyecto tiene más de 800 estrellas en GitHub y Sofía mantiene
+activamente el repositorio, respondiendo issues y aceptando contribuciones
+de la comunidad.
+
+AgentOps es otro proyecto de Sofía: una librería liviana en Python para
+loggear y trazar el comportamiento de agentes de IA en producción (qué
+herramientas invocan, con qué argumentos, y qué resultado devuelven), como
+capa de observabilidad para sistemas basados en LLMs.
+
+El stack técnico de Sofía incluye: programación (Python, TypeScript, SQL),
+IA generativa y agentes (LangChain, LlamaIndex, RAG, fine-tuning, tool
+use / function calling, prompt engineering), bases de datos vectoriales
+(Pinecone, Weaviate, pgvector), cloud (AWS - Bedrock, SageMaker, Lambda,
+certificación ML Specialty; también GCP Vertex AI), infraestructura
+(Docker, Kubernetes, CI/CD con GitHub Actions), y bases de datos
+(PostgreSQL, MongoDB, Redis).
+
+Sofía nació el 14 de mayo de 1993. Le gusta el running (corrió dos
+maratones) y la fotografía analógica. Da charlas ocasionalmente en
+meetups de IA de su ciudad. Fuera del trabajo, contribuye a proyectos open
+source de machine learning.

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Entorno
+.env
+
+# Salidas generadas (CVs en PDF, etc.)
+backend/outputs/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Perfil real (el repo sube con profile/example/, no con mis datos)
+backend/profile/*.txt
+
+# Resultados de pruebas con datos reales
+backend/scripts/resultado_*.json
+backend/scripts/*.pdf
+
+# Datos de prueba (capturas de ofertas)
+test-data/
