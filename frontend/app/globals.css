@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Paleta como triples RGB para que Tailwind pueda aplicar opacidad
+   (rgb(var(--x) / <alpha-value>)). Modo claro por defecto; la clase .dark
+   la reemplaza. */
+:root {
+  --violeta: 108 74 182; /* #6C4AB6 */
+  --acento: 201 138 62; /* #C98A3E */
+  --bg: 250 248 253;
+  --surface: 255 255 255;
+  --surface-alt: 243 238 251;
+  --borde: 229 222 242;
+  --texto: 27 25 34;
+  --texto-muted: 92 86 107;
+}
+
+.dark {
+  --violeta: 163 133 240; /* #A385F0 */
+  --acento: 232 179 107; /* #E8B36B */
+  --bg: 18 16 22;
+  --surface: 28 26 36;
+  --surface-alt: 36 33 48;
+  --borde: 50 45 64;
+  --texto: 236 233 243;
+  --texto-muted: 164 158 179;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--texto));
+  font-family: "Inter", system-ui, sans-serif;
+}
