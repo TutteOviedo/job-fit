@@ -39,6 +39,17 @@ npm run dev                        # queda en http://localhost:3000
 
 Con el backend en `:8000` y el frontend en `:3000`, CORS ya está configurado en `main.py` para esos orígenes.
 
+## Tests
+
+```bash
+cd backend
+pip install -r requirements-dev.txt
+pytest
+```
+
+Prueban la API sin llamar al modelo, así que no hace falta una API key. Corren en cada push junto con el
+build del frontend.
+
 ## API
 
 ### `POST /api/process` — `multipart/form-data`
